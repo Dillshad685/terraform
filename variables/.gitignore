@@ -1,0 +1,12 @@
+# Terraform generated files and directories
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Local overrides
+override.tf
+override.tf.json
