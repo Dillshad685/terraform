@@ -10,7 +10,7 @@ variable "instance_type" {
 
 variable "ec2_tags" {
     type = map
-    {
+    default = {
     Name = "terraform"
     Terraform = "true"
     Course = "joindevops"
@@ -18,22 +18,22 @@ variable "ec2_tags" {
 }
 
 variable egress_from_port {
-    type = integer
+    type = number
     default = 0
 }
 
 variable egress_to_port {
-    type = integer
+    type = number
     default = 0
 }
 
 variable ingress_from_port {
-    type = integer
+    type = number
     default = 0
 }
 
 variable ingress_to_port {
-    type = integer
+    type = number
     default = 0
 }
 
@@ -49,6 +49,6 @@ variable protocol {
 }
 
 variable cidr_range {
-    type = map
+    type = list
     default = ["0.0.0.0/0"]
 }
