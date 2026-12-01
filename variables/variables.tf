@@ -40,7 +40,7 @@ variable ingress_to_port {
 variable sg_name {
     type = string
     default = "allow-all"
-    description = "security group name to attach to ec2 instance
+    description = "security group name to attach to ec2 instance"
 }
 
 variable protocol {
