@@ -1,4 +1,4 @@
 variable "environment" {
-    default = "dev"
+    default = "prod"
     type = string
 }
