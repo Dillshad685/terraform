@@ -5,6 +5,6 @@ variable "environment" {
 
 variable "instances" {
     default = [ "mongodb", "mysql", "rabbitmq" ]
-    type = string
+    type = list
 }
 

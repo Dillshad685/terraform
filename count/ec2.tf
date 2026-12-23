@@ -1,5 +1,5 @@
 resource "aws_instance" "terraform" {
-    count = 0
+    #count = 0
     count = length(var.instances)
     ami = "ami-0055977a6e828a4f4"
     instance_type = var.environment == "dev" ? "t3.micro" : "t3.small"
