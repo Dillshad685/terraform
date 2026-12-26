@@ -13,5 +13,5 @@ variable "zoneid" {
 }
 
 variable "domain_name" {
-    default = dillshad.shop
+    default = "dillshad.shop"
 }
