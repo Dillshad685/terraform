@@ -9,8 +9,8 @@ resource "aws_instance" "terraform" {
     }
 }
 
-resource "aws_security_group" "allow_all"{
-    name = "allow-all"
+resource "aws_security_group" "allow_ports"{
+    name = "allow-ports"
 
 egress {
     from_port   = 0 #from port 0 to port 0 all ports
