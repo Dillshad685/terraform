@@ -1,4 +1,4 @@
-variable "instances" = {
+variable "instances" {
     default = [ "mongodb", "redis"]
     default = {
         mongodb = t3.micro
