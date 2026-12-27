@@ -4,7 +4,7 @@ resource "aws_instance" "terraform" {
   instance_type          = each.value
   vpc_security_group_ids = [aws_security_group.allow_ports.id]
   tags = {
-    Name      = "each.key"
+    Name      = each.key
     Terraform = "true"
   }
 }
