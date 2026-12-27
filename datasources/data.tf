@@ -20,7 +20,7 @@ output "ami_id"{
 }
 
 data "aws_instance" "mongodb"{
-    instance_id = "i-07584037bac0837a3"
+    instance_id = "i-05623f7f68320abca"
 }
 output "instance"{
     value = data.aws_instance.mongodb.private_ip
