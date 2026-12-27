@@ -25,7 +25,7 @@ resource "aws_security_group" "allow_ports" {
     cidr_blocks = ["0.0.0.0/0"] #internet
   }
   tags = {
-    Name = "allow-all"
+    Name = "allow-ports"
   }
 
 }
