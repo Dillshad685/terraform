@@ -2,7 +2,7 @@ resource "aws_instance" "terraform" {
     for_each = var.instances
     ami = "ami-0055977a6e828a4f4"
     instance_type = each.value
-    vpc_security_group_ids = [aws_security_group.allow_all.id] 
+    vpc_security_group_ids = [aws_security_group.allow_ports.id] 
     tags = {
         Name = "terraform"
         Terraform = "true"
